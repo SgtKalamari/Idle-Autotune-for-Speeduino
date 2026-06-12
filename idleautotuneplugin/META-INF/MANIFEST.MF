@@ -1,2 +1,2 @@
 Manifest-Version: 1.0
-ApplicationPlugin: com.yourname.speeduinoidle.IdleAutoTunePlugin
+ApplicationPlugin: idleautotuneplugin.IdlePidAutotunePlugin
